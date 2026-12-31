@@ -2,5 +2,6 @@
 window.BOT_LINKS = {
   roman: "", kerem: "", bram: "", ellis: "", sandor: "", evaristo: "", soren: "", twenty: ""
 };
-// Once a man's pictures are in img/men (roman.webp for mask on, roman-off.webp for mask off), add his id here: ["roman","kerem"]
-window.PICS = [];
+// Mask-on pictures that are in img/men (roman.webp), and mask-off ones (roman-off.webp). Add his id to each list.
+window.PICS = ["roman"];
+window.PICS_OFF = [];
