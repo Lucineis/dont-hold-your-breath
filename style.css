@@ -42,7 +42,7 @@ h1 span{display:block}
 /* the cloakroom wall */
 .wall{position:relative;background:#153c3e url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cg fill='none' stroke='%23d3a553' stroke-opacity='.26' stroke-width='1.4'%3E%3Cg id='f'%3E%3Cpath d='M0 48a48 48 0 0 1 96 0M10 48a38 38 0 0 1 76 0M20 48a28 28 0 0 1 56 0'/%3E%3Cpath d='M48 48V0M48 48L14 14M48 48L82 14M48 48L30 4M48 48L66 4'/%3E%3C/g%3E%3Cpath d='M-48 96a48 48 0 0 1 96 0M-38 96a38 38 0 0 1 76 0M-28 96a28 28 0 0 1 56 0M0 96V48M0 96L34 62M0 96L18 52M48 96a48 48 0 0 1 96 0M58 96a38 38 0 0 1 76 0M68 96a28 28 0 0 1 56 0M96 96V48M96 96L62 62M96 96L78 52'/%3E%3C/g%3E%3C/svg%3E") 50% 0/96px}
 .hook{position:relative;padding:0 1.1rem 4.6rem;overflow:hidden;isolation:isolate}
-.hook:before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(min(560px,95%) 420px at var(--x,50%) 210px,color-mix(in srgb,var(--c) 30%,rgba(255,214,140,.5)),transparent 72%),linear-gradient(rgba(6,20,22,.28),rgba(6,20,22,.62))}
+.hook:before{content:"";position:absolute;z-index:-1;inset:0;background-image:radial-gradient(520px 400px at var(--x,50%) 210px,color-mix(in srgb,var(--c) 34%,rgba(255,214,140,.62)),transparent 74%),linear-gradient(rgba(6,20,22,.22),rgba(6,20,22,.6))}
 .rail{height:34px;margin:0 -1.1rem;background:linear-gradient(#8a5a2c,#5d3817 45%,#3b210b 88%,#1c0f04);box-shadow:0 9px 14px rgba(0,0,0,.45)}
 .in{max-width:1040px;margin:auto;display:grid;justify-items:center;gap:0}
 .peg{position:relative;width:min(70vw,310px);padding-top:26px;transform-origin:50% 12px}
