@@ -123,3 +123,18 @@ dialog .x button{height:44px;padding:0 1.2em;border-radius:99px;color:#2b1808;ba
 @media(min-width:820px){dialog{height:min(94dvh,1100px);border-radius:12px}.page{grid-template-columns:5fr 6fr;gap:2.6rem;padding:2.4rem 2.6rem 3.4rem}.pic{position:sticky;top:84px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 html,a,button,summary,label,input,[role=button]{touch-action:manipulation}
+/* no bright paper: dark lacquer tickets and files, brass and lamplight */
+:root{--paper:#241812;--ink:#f3e4c6}
+.tick{background:radial-gradient(circle at 0 50%,transparent 12px,#291b13 13px) 0 0/51% 100% no-repeat,radial-gradient(circle at 100% 50%,transparent 12px,#291b13 13px) 100% 0/51% 100% no-repeat}
+.tick:before{border-color:#a87c36}
+.tick h2,.page h2,.page h3{color:#ffd68a}
+.tick .as,.page .as{color:#d9a860}
+.quote{color:#fff0cf}.quote .h,.reply{color:#8fe0c4}
+.page .quote{border-color:#8a642c}
+.empty .tag{background:#d9c49a}
+.board i{opacity:.32}
+.lie input{background:#150d08;color:#f3e4c6;border-color:#a87c36}.lie input::placeholder{color:#b99f78;opacity:1}
+.clue{background:#3a2719;box-shadow:0 5px 14px rgba(0,0,0,.45)}.clue b{color:#ff8f76}
+.ways li{border-color:#5c4224}.ways li:before{color:#e0b060}.key{color:#cdb48a}
+.honest .float{background:#1d4a48;color:#d8f5e6;border-color:#8fe0c4}.honest .float i{background:repeating-linear-gradient(#8fe0c4 0 3px,transparent 3px 6px)}
+.fog i{opacity:.26}.fog i+i{opacity:.38}
