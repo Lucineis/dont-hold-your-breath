@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Don’t Hold Your Breath</title>
+<meta name="description" content="A city where the fog makes everybody tell the truth. Eight masked men, and the only woman who can lie to them.">
+<meta property="og:title" content="Don’t Hold Your Breath">
+<meta property="og:description" content="A city where the fog makes everybody tell the truth. Eight masked men, and the only woman who can lie to them.">
+<meta property="og:image" content="https://lucineis.github.io/dont-hold-your-breath/img/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#122a2c">
+<link rel="icon" href="img/masks/roman.svg">
+<link rel="preload" href="fonts/title.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<header class="hero" id="top">
+<img class="bg" src="img/hero.jpg" alt="">
+<div class="roll r1" aria-hidden="true"></div><div class="roll r2" aria-hidden="true"></div>
+<a class="barlink" href="/" aria-label="Back to the bar: all of Luci’s series"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h18c0 6-4 8-9 8S3 15 3 9zM12 17v5M8 22h8"/></svg>The bar</a>
+<h1>Don’t Hold <span>Your Breath</span></h1>
+<p class="flip" data-honest="You came for the gas masks. It’s all right. So did everybody.">It’s 1927, and the fog in Brevane makes everyone tell the truth. So they all wear masks. You’re the only one who doesn’t need to.</p>
+<nav class="row" aria-label="The masks"></nav>
+</header>
+<main>
+<section class="vent"><div>
+<h2>Please hang up your mask</h2>
+<p class="flip" data-honest="Everything on this page has just stopped lying to you. Go and read their cards again.">Welcome to the cloakroom. One lungful of what’s outside, and for an hour you can’t tell a lie. Everybody here has something they’d rather you didn’t ask. They’re very polite about it, as long as the vent stays shut.</p>
+<button class="btn ventbtn" aria-pressed="false"><i aria-hidden="true"></i><span>Open the vent</span></button>
+</div></section>
+<div class="wall" id="wall"></div>
+<section class="last" id="last"><div>
+<h2 class="flip" data-honest="You’ve been breathing it for ages">Your filter’s nearly finished</h2>
+<p>All of the men know each other, and they turn up in each other’s stories. Begin with Roman if you want them in order, and leave the last hook for last.</p>
+<h3>What are you in the mood for?</h3>
+<div class="moods" role="group" aria-label="Pick a mood"></div><div class="picks" aria-live="polite"></div>
+<a class="btn tobar" href="https://lucineis.github.io/">Back to the bar</a>
+<footer><p>Don’t Hold Your Breath is a series of roleplay stories by Luci. It’s all made up, and everybody in it is an adult. They’re dark in places: there’s killing, grief, captivity and cruelty in some of them.</p><p><a href="#top">Back up to the street</a></p></footer>
+</div></section>
+</main>
+<div class="fog" aria-hidden="true"><i></i><i></i></div>
+<button class="float ventbtn" aria-pressed="false"><i aria-hidden="true"></i><span>Open the vent</span></button>
+<div class="filter" aria-hidden="true"><svg viewBox="0 0 80 112"><defs><linearGradient id="fb" x2="1"><stop stop-color="#5c3f18"/><stop offset=".25" stop-color="#f7dc9a"/><stop offset=".55" stop-color="#c08a3c"/><stop offset="1" stop-color="#4a3010"/></linearGradient><clipPath id="fc"><rect x="16" y="28" width="48" height="66" rx="7"/></clipPath></defs><rect x="28" y="2" width="24" height="12" rx="3" fill="url(#fb)" stroke="#2a1a08"/><rect x="10" y="12" width="60" height="14" rx="5" fill="url(#fb)" stroke="#2a1a08"/><rect x="12" y="24" width="56" height="74" rx="9" fill="#101a1a" stroke="#2a1a08" stroke-width="2"/><g clip-path="url(#fc)"><rect x="16" y="28" width="48" height="66" fill="#26383a"/><rect class="lvl" x="16" y="28" width="48" height="66" fill="#8fe0c4"/><g class="puffs" fill="#eef4ec"><circle cx="24" cy="32" r="12"/><circle cx="42" cy="26" r="15"/><circle cx="58" cy="33" r="12"/></g></g><path d="M22 34v52" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".4"/><path d="M56 42h8M58 53h6M56 64h8M58 75h6" stroke="#f7dc9a" stroke-width="2"/><rect x="8" y="96" width="64" height="13" rx="5" fill="url(#fb)" stroke="#2a1a08"/></svg><b>Fresh filter</b></div>
+<dialog id="man" aria-labelledby="mname"></dialog>
+<script src="links.js"></script><script src="data.js?v=1"></script><script src="site.js?v=1"></script>
+</body></html>
