@@ -138,3 +138,7 @@ html,a,button,summary,label,input,[role=button]{touch-action:manipulation}
 .ways li{border-color:#5c4224}.ways li:before{color:#e0b060}.key{color:#cdb48a}
 .honest .float{background:#1d4a48;color:#d8f5e6;border-color:#8fe0c4}.honest .float i{background:repeating-linear-gradient(#8fe0c4 0 3px,transparent 3px 6px)}
 .fog i{opacity:.26}.fog i+i{opacity:.38}
+/* the two pictures can be different shapes: the frame fits whichever one is showing */
+.pic .off{position:absolute;inset:0}
+.honest .pic:has(.off) .off{position:relative}
+.honest .pic:has(.off) .p:not(.off){position:absolute;inset:0}
